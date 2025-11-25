@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "customer": "",
+    "project": "",
+    "quoteNo": "25-5555",
+    "salesRep": "Alex"
+  },
+  "prices": {
+    "cooler": {
+      "wall": 9.72,
+      "ceiling": 9.72,
+      "floor": 11.92
+    },
+    "freezer": {
+      "wall": 12.46,
+      "ceiling": 12.46,
+      "floor": 14.49
+    },
+    "doorCooler": 981,
+    "doorFreezer": 1125,
+    "profitPct": 0,
+    "freight": 0
+  },
+  "box1Type": "cooler",
+  "box1Walls": [
+    {
+      "id": "1",
+      "lengthFt": 8,
+      "lengthIn": 0,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948597403",
+      "lengthFt": 8,
+      "lengthIn": 4,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948605083",
+      "lengthFt": 45,
+      "lengthIn": 4,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948611272",
+      "lengthFt": 78,
+      "lengthIn": 4,
+      "heightFt": 8,
+      "heightIn": 6
+    }
+  ],
+  "box1Ceilings": [
+    {
+      "id": "1",
+      "widthFt": 45,
+      "widthIn": 11,
+      "lengthFt": 45,
+      "lengthIn": 4
+    },
+    {
+      "id": "1763948633389",
+      "widthFt": 12,
+      "widthIn": 2,
+      "lengthFt": 22,
+      "lengthIn": 2
+    },
+    {
+      "id": "1763948642214",
+      "widthFt": 14,
+      "widthIn": 1,
+      "lengthFt": 14,
+      "lengthIn": 1
+    }
+  ],
+  "box1Floors": [
+    {
+      "id": "1",
+      "widthFt": 14,
+      "widthIn": 4,
+      "lengthFt": 45,
+      "lengthIn": 5
+    },
+    {
+      "id": "1763948662119",
+      "widthFt": 12,
+      "widthIn": 2,
+      "lengthFt": 25,
+      "lengthIn": 2
+    },
+    {
+      "id": "1763948667783",
+      "widthFt": 44,
+      "widthIn": 4,
+      "lengthFt": 44,
+      "lengthIn": 4
+    }
+  ],
+  "box1Doors": 5,
+  "box1AddOns": [
+    {
+      "id": "1763948674972",
+      "label": "ROOF",
+      "qty": 4,
+      "unit": 252
+    }
+  ],
+  "box2Type": "freezer",
+  "box2Walls": [
+    {
+      "id": "1",
+      "lengthFt": 25,
+      "lengthIn": 2,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948701049",
+      "lengthFt": 45,
+      "lengthIn": 2,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948706094",
+      "lengthFt": 45,
+      "lengthIn": 4,
+      "heightFt": 8,
+      "heightIn": 6
+    },
+    {
+      "id": "1763948710815",
+      "lengthFt": 45,
+      "lengthIn": 2,
+      "heightFt": 8,
+      "heightIn": 6
+    }
+  ],
+  "box2Ceilings": [
+    {
+      "id": "1",
+      "widthFt": 45,
+      "widthIn": 5,
+      "lengthFt": 45,
+      "lengthIn": 5
+    },
+    {
+      "id": "1763948728584",
+      "widthFt": 45,
+      "widthIn": 2,
+      "lengthFt": 45,
+      "lengthIn": 2
+    }
+  ],
+  "box2Floors": [
+    {
+      "id": "1",
+      "widthFt": 45,
+      "widthIn": 2,
+      "lengthFt": 45,
+      "lengthIn": 2
+    },
+    {
+      "id": "1763948739958",
+      "widthFt": 45,
+      "widthIn": 2,
+      "lengthFt": 45,
+      "lengthIn": 2
+    }
+  ],
+  "box2Doors": 1,
+  "box2AddOns": [
+    {
+      "id": "1763948746549",
+      "label": "ROOF ",
+      "qty": 2,
+      "unit": 45
+    },
+    {
+      "id": "1763948759151",
+      "label": "ROOK ",
+      "qty": 45,
+      "unit": 25
+    }
+  ],
+  "includeBox2": true,
+  "savedDate": "2025-11-24T01:53:59.782Z"
+}
